@@ -3,6 +3,14 @@
 All notable changes to this module are documented here. Versions follow the module's `module.json`
 `version` field, which is what Foundry checks to detect an available update.
 
+## [1.4.6] - 2026-12-25
+
+### Changed
+- **Verified on Foundry 14.371 with dnd5e 6.1.2.** Checked in a live client: level, hit points, hit
+  dice and doubled spell slots, including after casting and resting; the default sheet and Tidy 5e;
+  the spell source repair; level-up reminders; and adding a second class. The manifest now names both
+  versions. No module code changed.
+
 ## [1.4.5] - 2026-10-29
 
 ### Fixed
